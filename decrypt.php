@@ -931,7 +931,7 @@ class MflacRelayServer
         }
 
         if (!$url || !$ekey) {
-            $this->showHelpPage();
+            http_response_code(404);
             return;
         }
 
