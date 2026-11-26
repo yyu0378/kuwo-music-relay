@@ -31,7 +31,7 @@
 // ============================================================
 define('RELAY_CACHE_DIR', sys_get_temp_dir() . '/mflac_relay');
 define('RELAY_LOG_FILE', __DIR__ . '/access.log');
-define('RELAY_ENABLE_LOG', true);
+define('RELAY_ENABLE_LOG', false);
 define('RELAY_CACHE_TIME', 3600);          // Cache TTL in seconds (default: 1 hour)
 define('RELAY_DOWNLOAD_TIMEOUT', 300);     // Download timeout in seconds (default: 5 min)
 define('RELAY_CONNECT_TIMEOUT', 15);       // Connection timeout in seconds
